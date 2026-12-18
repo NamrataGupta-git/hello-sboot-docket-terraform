@@ -4,21 +4,21 @@ steps:
   - name: hashicorp/terraform:1.9.8
     entrypoint: terraform
     args:
-      - '-chdir=terraform\environments\dev'
+      - '-chdir=terraform/environments/dev'
       - init
 
   # Step 2: Validate Terraform
   - name: hashicorp/terraform:1.9.8
     entrypoint: terraform
     args:
-      - '-chdir=terraform\environments\dev'
+      - '-chdir=terraform/environments/dev'
       - validate
 
   # Step 3: Generate Terraform Plan
   - name: hashicorp/terraform:1.9.8
     entrypoint: terraform
     args:    
-      - '-chdir=terraform\environments\dev'
+      - '-chdir=terraform/environments/dev'
       - plan
       - -out=tfplan
 
@@ -26,7 +26,7 @@ steps:
   - name: hashicorp/terraform:1.9.8
     entrypoint: terraform
     args:
-      - '-chdir=terraform\environments\dev'
+      - '-chdir=terraform/environments/dev'
       - apply
       - -auto-approve
       - tfplan
