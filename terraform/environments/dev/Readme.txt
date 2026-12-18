@@ -66,3 +66,42 @@
 ╵
 
 /////////// Added Service Usage Admin
+/////////////
+
+
+
+
+
+│ Error: googleapi: Error 403: Required "container.clusters.create" permission(s) for "projects/project-4f4648a6-bab6-47a6-83b/locations/us-central1/clusters/terraform-gke-cluster".
+│ Details:
+│ [
+│   {
+│     "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+│     "domain": "iam.googleapis.com",
+│     "metadata": {
+│       "error_info_id": "CiQwMWEyOGFlMS1kNGM1LTcyNjMtYmNiYi1iNTExZGM2M2YxYTkSXHByb2plY3RzL3Byb2plY3QtNGY0NjQ4YTYtYmFiNi00N2E2LTgzYi9sb2NhdGlvbnMvdXMtY2VudHJhbDEvY2x1c3RlcnMvdGVycmFmb3JtLWdrZS1jbHVzdGVy",
+│       "permission": "container.clusters.create",
+│       "resource": "projects/project-4f4648a6-bab6-47a6-83b/locations/us-central1/clusters/terraform-gke-cluster",
+│       "troubleshooter_url": "https://console.cloud.google.com/iam-admin/troubleshooter/summary;errorId=CiQwMWEyOGFlMS1kNGM1LTcyNjMtYmNiYi1iNTExZGM2M2YxYTkSXHByb2plY3RzL3Byb2plY3QtNGY0NjQ4YTYtYmFiNi00N2E2LTgzYi9sb2NhdGlvbnMvdXMtY2VudHJhbDEvY2x1c3RlcnMvdGVycmFmb3JtLWdrZS1jbHVzdGVy"
+│     },
+│     "reason": "IAM_PERMISSION_DENIED"
+│   },
+│   {
+│     "@type": "type.googleapis.com/google.rpc.RequestInfo",
+│     "requestId": "0x39ed9b7bee211c84"
+│   },
+│   {
+│     "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+│     "domain": "container.googleapis.com",
+│     "reason": "IAM_PERMISSION_DENIED"
+│   }
+│ ]
+│ , forbidden
+│ 
+│   with google_container_cluster.primary,
+│   on main.tf line 19, in resource "google_container_cluster" "primary":
+│   19: resource "google_container_cluster" "primary" {
+│ 
+╵
+
+
