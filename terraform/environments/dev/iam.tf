@@ -3,5 +3,5 @@ resource "google_project_iam_member" "gke_admin" {
 
   role = "roles/container.admin"
 
-  member = "user:gupta.m.namrata@gmail.com"
+  member = "user:507485193043-compute@developer.gserviceaccount.com"
 }
